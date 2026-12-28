@@ -1,0 +1,6 @@
+use_frameworks!
+target 'SRDialog_Tests' do
+  pod 'SRDialog', :path => '../'
+  
+  
+end
