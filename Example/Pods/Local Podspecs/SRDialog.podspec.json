@@ -1,0 +1,22 @@
+{
+  "name": "SRDialog",
+  "version": "0.1.0",
+  "summary": "A short description of SRDialog.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/doublek/SRDialog",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "doublek": "2578138035@qq.com"
+  },
+  "source": {
+    "git": "https://github.com/doublek/SRDialog.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "10.0"
+  },
+  "source_files": "SRDialog/Classes/**/*"
+}
